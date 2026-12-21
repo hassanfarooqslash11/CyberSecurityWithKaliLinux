@@ -1,9 +1,0 @@
-cmd => sudo ufw version
-
-output => ufw 0.36.2
-
-Print the result uncomplicated firewall.(Use to check that id it available or nor).
-
-cmd => sudo firewall status 
-
-output => Status: active
